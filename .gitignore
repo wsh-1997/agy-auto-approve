@@ -1,0 +1,8 @@
+# watcher runtime output (logs, card screenshots)
+_dsh_shots/
+*.log
+
+# OS junk
+Thumbs.db
+desktop.ini
+.DS_Store
